@@ -1,0 +1,17 @@
+PATTERNMIND AI - BUILD APK WITHOUT ANDROID STUDIO
+
+You do NOT need to install Android Studio. GitHub Actions will build the APK online.
+
+ONE-TIME STEPS (using a browser):
+1. Sign in to GitHub or create a free account at https://github.com/.
+2. Create a new repository named PatternMindAI. Choose Public or Private.
+3. Extract this ZIP on your computer.
+4. Open the extracted patternmind_android folder. Upload ALL files and folders INSIDE it to the repository (not the outer folder).
+5. In GitHub, open the Actions tab. If prompted, enable workflows.
+6. The workflow named "Build PatternMind AI APK" should start after upload to the main branch. If it does not, open Actions > Build PatternMind AI APK > Run workflow.
+7. Wait for the run to finish successfully. Open that run and scroll to Artifacts.
+8. Download PatternMindAI-debug-apk.zip, extract it, and install app-debug.apk on your Android phone.
+
+If GitHub asks for permission to run workflows, approve it.
+
+The APK is a debug build for testing/college demonstration. It is not a Play Store release-signed APK.
